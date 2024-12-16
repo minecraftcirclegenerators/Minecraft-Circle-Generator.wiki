@@ -1,4 +1,4 @@
-**How to Use the Minecraft Circle Generator Using Google Calendar**
+**How to Use the Minecraft Circle Generator**
 Minecraft is a sandbox game where building intricate designs often requires precision. Creating perfect circles in Minecraft, a world of blocks, can be tricky due to its pixelated nature. A popular solution is the [Minecraft Circle Generator](https://minecraftcirclegenerate.net/), a tool that visually aids in designing circles and arcs. Interestingly, combining it with Google Calendar allows you to organize your building plans systematically. Below is a step-by-step guide to using this tool in conjunction with Google Calendar.
 
 **Step 1: Access the Minecraft Circle Generator**
